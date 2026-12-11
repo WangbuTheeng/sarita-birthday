@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>जन्मदिनको शुभकामना Sarita Baini! | Happy Birthday Sarita Tamang</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FDF8F5',
+            blush: '#F7E6E4',
+            rosegold: '#D98A8C',
+            rosegoldDark: '#B86669',
+            burgundy: '#5C1E2E',
+            burgundyDeep: '#3D111D',
+            gold: '#D4AF37',
+            goldLight: '#F3E5AB',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            nepali: ['"Noto Sans Devanagari"', 'sans-serif'],
+            handwriting: ['"Caveat"', 'cursive'],
+          },
+          boxShadow: {
+            polaroid: '0 14px 32px -8px rgba(92, 30, 46, 0.16), 0 4px 12px -2px rgba(92, 30, 46, 0.08)',
+            glow: '0 0 28px rgba(212, 175, 55, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FDF8F5;
+      color: #3D111D;
+      overflow-x: hidden;
+    }
+
+    .bg-festive-pattern {
+      background-image: radial-gradient(rgba(217, 138, 140, 0.22) 1.5px, transparent 1.5px),
+                        radial-gradient(rgba(212, 175, 55, 0.18) 1.5px, #FDF8F5 1.5px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+    }
+
+    /* Non-blocking decorative layers */
+    #confettiCanvas,
+    #petalContainer {
+      pointer-events: none !important;
+    }
+
+    @keyframes floatDown {
+      0% { transform: translateY(-10vh) rotate(0deg) translateX(0px); opacity: 0; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.75; }
+      100% { transform: translateY(110vh) rotate(360deg) translateX(35px); opacity: 0; }
+    }
+
+    .petal {
+      position: fixed;
+      top: -5vh;
+      pointer-events: none !important;
+      animation: floatDown linear infinite;
+    }
+
+    @keyframes noteRise {
+      0% { transform: translateY(0) scale(0.8) rotate(-10deg); opacity: 0; }
+      25% { opacity: 1; }
+      100% { transform: translateY(-90px) scale(1.25) rotate(18deg); opacity: 0; }
+    }
+
+    .floating-note {
+      position: absolute;
+      pointer-events: none !important;
+      animation: noteRise 2.2s ease-out forwards;
+    }
+
+    @keyframes flicker {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.96; }
+      33% { transform: scale(1.08, 0.95) rotate(2deg); opacity: 1; }
+      66% { transform: scale(0.94, 1.06) rotate(-1deg); opacity: 0.92; }
+    }
+
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flicker 1.1s infinite ease-in-out;
+    }
+
+    @keyframes smokeRise {
+      0% { transform: translateY(0) scale(0.6); opacity: 0.85; }
+      100% { transform: translateY(-45px) scale(1.8); opacity: 0; }
+    }
+
+    .smoke-puff {
+      animation: smokeRise 1.6s ease-out forwards;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 96px;
+      height: 26px;
+      background: linear-gradient(135deg, rgba(217, 138, 140, 0.55), rgba(212, 175, 55, 0.45));
+      backdrop-filter: blur(2px);
+      border-left: 2px dashed rgba(255, 255, 255, 0.6);
+      border-right: 2px dashed rgba(255, 255, 255, 0.6);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+      pointer-events: none !important;
+      z-index: 10;
+    }
+
+    @keyframes hugHeart {
+      0% { transform: translate(-50%, 0) scale(0.5); opacity: 1; }
+      100% { transform: translate(calc(-50% + var(--tx)), var(--ty)) scale(1.4) rotate(var(--rot)); opacity: 0; }
+    }
+
+    .hug-heart {
+      position: fixed;
+      pointer-events: none !important;
+      z-index: 60;
+      animation: hugHeart 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .lyric-line {
+      transition: all 0.35s ease;
+    }
+    .lyric-line.active-lyric {
+      background: linear-gradient(90deg, rgba(247, 230, 228, 0.95), rgba(243, 229, 171, 0.65));
+      border-color: #D4AF37;
+      transform: scale(1.02);
+      box-shadow: 0 6px 18px -4px rgba(92, 30, 46, 0.14);
+    }
+
+    button, a {
+      position: relative;
+      z-index: 20;
+      touch-action: manipulation;
+    }
+
+    /* Premium editorial polish */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+      opacity: 0.34;
+      background:
+        repeating-linear-gradient(115deg, rgba(92, 30, 46, 0.018) 0, rgba(92, 30, 46, 0.018) 1px, transparent 1px, transparent 7px);
+      mix-blend-mode: multiply;
+    }
+
+    .hero-flower {
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-flower::before,
+    .hero-flower::after {
+      content: "";
+      position: absolute;
+      inset: 18%;
+      border: 1px solid rgba(217, 138, 140, 0.38);
+      border-radius: 50%;
+    }
+
+    .hero-flower::after {
+      inset: 36%;
+      background: rgba(212, 175, 55, 0.10);
+      box-shadow: 0 0 45px rgba(212, 175, 55, 0.18);
+    }
+
+    .hero-flower-left {
+      left: -105px;
+      top: 155px;
+      transform: rotate(-18deg);
+    }
+
+    .hero-flower-right {
+      right: -110px;
+      top: 80px;
+      transform: rotate(22deg);
+    }
+
+    .hero-name {
+      text-wrap: balance;
+      text-shadow: 0 12px 36px rgba(92, 30, 46, 0.10);
+    }
+
+    .hero-name::after {
+      content: "";
+      display: block;
+      width: 88px;
+      height: 4px;
+      margin: 18px auto 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, #D4AF37, #D98A8C, transparent);
+    }
+
+    .distance-badge {
+      box-shadow: 0 12px 30px rgba(92, 30, 46, 0.08);
+      backdrop-filter: blur(12px);
+    }
+
+    .premium-portrait {
+      padding: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(247, 230, 228, 0.88));
+      box-shadow:
+        0 30px 70px -22px rgba(92, 30, 46, 0.32),
+        0 8px 20px rgba(92, 30, 46, 0.10);
+    }
+
+    .premium-portrait::before,
+    .premium-portrait::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      border-radius: 22px;
+      inset: -12px 12px 12px -12px;
+      transform: rotate(-3deg);
+      pointer-events: none;
+    }
+
+    .premium-portrait::after {
+      inset: 10px -14px -14px 14px;
+      transform: rotate(3deg);
+    }
+
+    .premium-portrait img {
+      filter: saturate(0.96) contrast(1.03);
+    }
+
+    .section-heading {
+      position: relative;
+      letter-spacing: -0.035em;
+    }
+
+    .section-heading::after {
+      content: "";
+      display: block;
+      width: 54px;
+      height: 1px;
+      margin: 16px auto 0;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    }
+
+    .luxury-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .luxury-card::before {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      right: -120px;
+      top: -120px;
+      border-radius: 50%;
+      border: 24px solid rgba(212, 175, 55, 0.055);
+      pointer-events: none;
+    }
+
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .scroll-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #galleryGrid article {
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    #birthdayPopup {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    #birthdayPopup.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #birthdayPopup .popup-card {
+      transform: scale(0.88) translateY(22px);
+      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #birthdayPopup.is-open .popup-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .popup-crown {
+      filter: drop-shadow(0 8px 12px rgba(212, 175, 55, 0.28));
+      animation: crownFloat 2.2s ease-in-out infinite;
+    }
+
+    .music-volume {
+      width: 58px;
+      accent-color: #5C1E2E;
+    }
+
+    @keyframes crownFloat {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+  </style>
+</head>
+<body class="bg-festive-pattern font-sans antialiased selection:bg-rosegold selection:text-white">
+
+  <!-- Non-blocking Confetti Canvas -->
+  <canvas id="confettiCanvas" class="fixed inset-0 z-40 pointer-events-none"></canvas>
+
+  <!-- Non-blocking Ambient Petals -->
+  <div id="petalContainer" class="fixed inset-0 z-10 overflow-hidden pointer-events-none" aria-hidden="true"></div>
+
+  <!-- Floating Sticky Nepali Song Controller Bar -->
+  <div class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 flex items-center justify-between sm:justify-end gap-3 bg-white/95 backdrop-blur-md border-2 border-gold/50 px-4 py-2.5 rounded-full shadow-polaroid">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div id="musicEqualizer" class="flex items-end gap-0.5 h-4 w-4 shrink-0" aria-hidden="true">
+        <span class="eq-bar w-1 h-1.5 bg-rosegold rounded-full transition-all duration-150"></span>
+        <span class="eq-bar w-1 h-3.5 bg-burgundy rounded-full transition-all duration-150"></span>
+        <span class="eq-bar w-1 h-2 bg-gold rounded-full transition-all duration-150"></span>
+      </div>
+      <span id="stickySongStatus" class="text-xs font-bold text-burgundy truncate">
+        🎵 जन्मदिनको शुभकामना Sarita Baini
+      </span>
+    </div>
+
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button type="button" id="stickyPlayBtn" onclick="window.toggleNepaliSong()" class="px-4 py-2 rounded-full bg-burgundy text-cream text-xs font-bold hover:bg-rosegoldDark active:scale-95 transition-all cursor-pointer flex items-center gap-1.5 shadow">
+        <span id="stickyPlayIcon">▶</span>
+        <span id="stickyPlayLabel">Play Song</span>
+      </button>
+      <button type="button" id="muteBtn" onclick="window.toggleSongMute()" aria-label="Mute or Unmute" class="p-2 rounded-full bg-blush text-burgundy hover:bg-rosegold/30 active:scale-95 transition-all cursor-pointer" title="Mute / Unmute">
+        <span id="muteIcon" class="text-sm">🔊</span>
+      </button>
+      <label class="flex items-center gap-1 text-[10px] font-bold text-burgundy/70" title="Song volume">
+        <span aria-hidden="true">🔉</span>
+        <input id="songVolume" class="music-volume cursor-pointer" type="range" min="0" max="100" value="65" aria-label="Song volume" oninput="window.setSongVolume(this.value)" />
+      </label>
+    </div>
+  </div>
+
+  <!-- Hero Section (Immediately Interactive - Zero Blocking Modal) -->
+  <header class="relative pt-10 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[90vw] max-w-4xl h-96 bg-gradient-to-b from-blush/80 via-rosegold/15 to-transparent rounded-full blur-3xl pointer-events-none"></div>
+    <div class="hero-flower hero-flower-left"></div>
+    <div class="hero-flower hero-flower-right"></div>
+
+    <div class="max-w-4xl mx-auto text-center relative z-20">
+      <!-- Distance Badge -->
+      <div class="distance-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-gold/50 mb-5">
+        <span class="text-rosegoldDark text-sm">✈️</span>
+        <span class="text-xs sm:text-sm font-semibold tracking-wide text-burgundy">
+          Nearly 5 Years Apart &bull; Always Close at Heart
+        </span>
+        <span class="text-rosegoldDark text-sm">💖</span>
+      </div>
+
+      <!-- Nepali + English Hero Headline -->
+      <p class="font-nepali text-lg sm:text-2xl font-bold text-rosegoldDark mb-2">
+        जन्मदिनको लाखौं शुभकामना, मेरी प्यारी सरिता बहिनी! 🌸
+      </p>
+      <h1 class="hero-name font-serif text-4xl sm:text-6xl md:text-7xl font-bold text-burgundy tracking-tight leading-[1.12] mb-5">
+        Happy Birthday,<br />
+        <span class="bg-gradient-to-r from-burgundy via-rosegoldDark to-gold bg-clip-text text-transparent italic">
+          Sarita Tamang!
+        </span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-burgundy/80 leading-relaxed mb-8">
+        Even though nearly 5 years and many miles separate us, you are always my favorite little sister and my greatest pride. Tap below to play your special Nepali birthday song!
+      </p>
+
+      <!-- Hero Primary CTA Buttons -->
+      <div class="relative flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div id="heroMusicWrapper" class="relative w-full sm:w-auto">
+          <button type="button" id="heroPlaySongBtn" onclick="window.toggleNepaliSong()" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-rosegoldDark to-burgundy text-white font-bold text-base sm:text-lg shadow-xl hover:shadow-glow active:scale-95 transition-all duration-200 cursor-pointer border-2 border-gold/50">
+            <span id="heroSongIcon" class="text-xl pointer-events-none">🎶</span>
+            <span id="heroSongText" class="pointer-events-none">Play Nepali Birthday Song</span>
+          </button>
+        </div>
+
+        <button type="button" onclick="window.celebrateConfetti()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white hover:bg-blush text-burgundy font-bold text-base border border-rosegold/50 shadow-sm active:scale-95 transition-all cursor-pointer">
+          <span>🎉 Shower Confetti</span>
+        </button>
+      </div>
+
+      <!-- Featured Portrait Spotlight -->
+      <div class="mt-12 sm:mt-14 max-w-md mx-auto">
+        <div onclick="window.openLightbox(3)" class="premium-portrait relative rounded-[28px] transform rotate-1 hover:rotate-0 transition-transform duration-500 cursor-pointer">
+          <div class="washi-tape"></div>
+          <div class="overflow-hidden rounded-xl aspect-[4/5] bg-blush">
+            <img
+              src="images/83ab442c-3a9a-4d48-81ee-7c71f4c5fe75.png"
+              alt="Sarita Tamang celebrating with a Happy Birthday sash and glowing cake"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x750/F7E6E4/5C1E2E?text=Janmadin+Ko+Shubhakamana+Sarita+Baini';"
+              class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <p class="font-handwriting text-2xl sm:text-3xl text-burgundy mt-4">
+            Janmadin ko Shubhakamana, Sarita Baini ✨👑
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Dedicated Nepali Happy Birthday Song & Synchronized Karaoke Card -->
+  <section id="nepali-song-section" class="py-12 sm:py-20 px-4 sm:px-6 max-w-4xl mx-auto relative z-20">
+    <div class="luxury-card scroll-reveal rounded-3xl bg-white/95 border-2 border-gold/45 shadow-polaroid p-6 sm:p-10 text-center">
+      <span class="uppercase tracking-[0.22em] text-xs font-bold text-rosegoldDark">
+        Dedicated To Sarita Baini
+      </span>
+      <h2 class="section-heading font-serif text-3xl sm:text-5xl font-bold text-burgundy mt-2 mb-2">
+        “जन्मदिनको शुभकामना सरिता बहिनी”
+      </h2>
+      <p class="text-sm sm:text-base text-burgundy/75 max-w-xl mx-auto mb-6">
+        A special Nepali birthday song written just for you. Press play to hear the celebratory melody and watch each verse light up!
+      </p>
+
+      <!-- Song Controls -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
+        <button type="button" id="cardPlayBtn" onclick="window.toggleNepaliSong()" class="px-7 py-3.5 rounded-full bg-burgundy text-cream font-bold text-sm sm:text-base shadow-lg hover:bg-rosegoldDark active:scale-95 transition-all cursor-pointer flex items-center gap-2 border border-gold/40">
+          <span id="cardPlayIcon">▶</span>
+          <span id="cardPlayLabel">Play Song &amp; Sing Along</span>
+        </button>
+        <button type="button" id="voiceSingBtn" onclick="window.speakNepaliWish()" class="px-6 py-3.5 rounded-full bg-blush text-burgundy font-bold text-sm sm:text-base border border-rosegold/50 hover:bg-rosegold/20 active:scale-95 transition-all cursor-pointer flex items-center gap-2">
+          <span>🗣️ Hear Voice Blessing</span>
+        </button>
+      </div>
+
+      <!-- Synchronized Karaoke Lyrics Box -->
+      <div id="lyricsContainer" class="space-y-3 text-left max-w-2xl mx-auto">
+        <div data-line="0" class="lyric-line p-4 rounded-2xl border border-blush bg-cream/60">
+          <p class="font-nepali text-lg sm:text-xl font-bold text-burgundy">
+            🎵 जन्मदिनको शुभकामना, मेरी प्यारी सरिता बहिनी,
+          </p>
+          <p class="text-xs sm:text-sm font-medium text-rosegoldDark mt-1">
+            Janmadin ko shubhakamana, meri pyari Sarita baini,
+          </p>
+        </div>
+
+        <div data-line="1" class="lyric-line p-4 rounded-2xl border border-blush bg-cream/60">
+          <p class="font-nepali text-lg sm:text-xl font-bold text-burgundy">
+            सधैं हाँसी-खुसी रहनु, फूल झैं सधैं फक्रिरहनु।
+          </p>
+          <p class="text-xs sm:text-sm font-medium text-rosegoldDark mt-1">
+            Sadhain hasi-khusi rahanu, phool jhain sadhain phakrirahanu.
+          </p>
+        </div>
+
+        <div data-line="2" class="lyric-line p-4 rounded-2xl border border-blush bg-cream/60">
+          <p class="font-nepali text-lg sm:text-xl font-bold text-burgundy">
+            पाँच वर्ष टाढा भए पनि, मुटुभरि तिम्रै माया छ,
+          </p>
+          <p class="text-xs sm:text-sm font-medium text-rosegoldDark mt-1">
+            Panch barsha tadha bhaye pani, mutubhari timrai maya chha,
+          </p>
+        </div>
+
+        <div data-line="3" class="lyric-line p-4 rounded-2xl border border-blush bg-cream/60">
+          <p class="font-nepali text-lg sm:text-xl font-bold text-burgundy">
+            Happy Birthday to you बहिनी सरिता, सफलताले सधैं चुमिरहोस्! 💖
+          </p>
+          <p class="text-xs sm:text-sm font-medium text-rosegoldDark mt-1">
+            Happy Birthday to you baini Sarita, saphalatale sadhain chumirahos!
+          </p>
+        </div>
+      </div>
+
+      <p id="audioFeedbackMsg" class="mt-4 text-xs font-semibold text-burgundy/70 min-h-[18px]">
+        Ready to play! Tap “Play Song &amp; Sing Along” above.
+      </p>
+    </div>
+  </section>
+
+  <!-- Section 2: Interactive Scrapbook & Memory Timeline (All 6 Uploaded Photos) -->
+  <section id="memories" class="py-14 sm:py-22 px-4 sm:px-6 max-w-6xl mx-auto relative z-20">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="uppercase tracking-[0.22em] text-xs font-bold text-rosegoldDark">
+        Through The Years
+      </span>
+      <h2 class="section-heading font-serif text-3xl sm:text-5xl font-bold text-burgundy mt-2 mb-4">
+        Growing Up &amp; Glowing Up
+      </h2>
+      <p class="text-burgundy/75 text-sm sm:text-base mb-6">
+        From our cherished childhood days in traditional Tamang attire to seeing you flourish today—filter memories or tap any photo to read a note for Sarita Baini.
+      </p>
+
+      <!-- Working Photo Filter Buttons -->
+      <div id="photoFilters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3" role="group" aria-label="Filter memories">
+        <button type="button" data-filter="all" onclick="window.filterMemories('all')" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-burgundy text-cream shadow-sm active:scale-95 transition-all cursor-pointer">
+          All 6 Memories
+        </button>
+        <button type="button" data-filter="childhood" onclick="window.filterMemories('childhood')" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-burgundy border border-rosegold/50 hover:bg-blush active:scale-95 transition-all cursor-pointer">
+          Childhood &amp; Culture
+        </button>
+        <button type="button" data-filter="celebration" onclick="window.filterMemories('celebration')" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-burgundy border border-rosegold/50 hover:bg-blush active:scale-95 transition-all cursor-pointer">
+          Celebrations &amp; Joy
+        </button>
+      </div>
+    </div>
+
+    <div id="memorySlideshow" class="scroll-reveal luxury-card mx-auto mb-10 max-w-3xl overflow-hidden rounded-3xl border border-gold/40 bg-white/90 p-4 shadow-polaroid sm:p-5">
+      <div class="grid items-center gap-5 sm:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+        <button type="button" onclick="window.openCurrentSlide()" class="group overflow-hidden rounded-2xl bg-blush text-left" aria-label="Open current slideshow photo">
+          <img id="slideshowImage" src="images/9c6deeca-9898-43e4-bc0f-ee037cf2e483.png" alt="Childhood memory of Sarita" class="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        </button>
+        <div class="px-1 py-2 text-center sm:text-left">
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-rosegoldDark">Memory slideshow</span>
+          <h3 id="slideshowTitle" class="mt-1 font-serif text-2xl font-bold text-burgundy sm:text-3xl" aria-live="polite"></h3>
+          <p id="slideshowCaption" class="mt-2 text-sm leading-relaxed text-burgundy/75"></p>
+          <p id="slideshowCount" class="mt-3 text-xs font-bold text-rosegoldDark" aria-live="polite"></p>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+            <button type="button" onclick="window.previousSlide()" aria-label="Previous memory" class="h-10 w-10 rounded-full border border-rosegold/40 bg-white font-bold text-burgundy transition hover:bg-blush">←</button>
+            <button type="button" id="slideshowPlayBtn" onclick="window.toggleSlideshow()" class="rounded-full bg-burgundy px-5 py-2.5 text-sm font-bold text-cream transition hover:bg-rosegoldDark">
+              ▶ Start slideshow
+            </button>
+            <button type="button" onclick="window.nextSlide()" aria-label="Next memory" class="h-10 w-10 rounded-full border border-rosegold/40 bg-white font-bold text-burgundy transition hover:bg-blush">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Responsive Scrapbook Grid -->
+    <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10"></div>
+  </section>
+
+  <!-- Section 3: Interactive Virtual Birthday Cake -->
+  <section id="cake-section" class="py-14 sm:py-22 px-4 sm:px-6 relative z-20">
+    <div class="luxury-card scroll-reveal max-w-3xl mx-auto rounded-3xl bg-gradient-to-b from-white/95 to-blush/70 border border-gold/40 shadow-polaroid p-8 sm:p-12 text-center">
+      <span class="uppercase tracking-[0.22em] text-xs font-bold text-rosegoldDark">
+        Make A Birthday Wish
+      </span>
+      <h2 class="section-heading font-serif text-3xl sm:text-5xl font-bold text-burgundy mt-2 mb-3">
+        Blow Out Your Candles, Sarita Baini!
+      </h2>
+      <p id="cakeInstruction" class="text-burgundy/80 text-sm sm:text-base max-w-lg mx-auto mb-8">
+        Close your eyes, make your biggest wish for the year ahead, and tap the candles or button below to blow them out across the miles!
+      </p>
+
+      <!-- Custom Interactive SVG Birthday Cake -->
+      <div class="relative max-w-xs sm:max-w-sm mx-auto my-4 select-none">
+        <svg id="birthdayCakeSvg" onclick="window.blowOutCandles()" viewBox="0 0 320 270" class="w-full h-auto drop-shadow-md cursor-pointer" role="button" tabindex="0" aria-label="Interactive birthday cake with candles">
+          <ellipse cx="160" cy="245" rx="140" ry="16" fill="#E8D3B9" />
+          <ellipse cx="160" cy="241" rx="132" ry="12" fill="#FFFDF9" stroke="#D4AF37" stroke-width="1.5" />
+
+          <!-- Bottom Tier -->
+          <rect x="55" y="175" width="210" height="65" rx="14" fill="#F2B5B8" />
+          <path d="M55 192 Q81 208 107 192 T160 192 T213 192 T265 192 L265 185 Q265 175 251 175 L69 175 Q55 175 55 185 Z" fill="#FFF8F6" />
+          <circle cx="80" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="107" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="134" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="160" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="186" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="213" cy="225" r="4" fill="#D4AF37" />
+          <circle cx="240" cy="225" r="4" fill="#D4AF37" />
+
+          <!-- Top Tier -->
+          <rect x="85" y="115" width="150" height="62" rx="12" fill="#D98A8C" />
+          <path d="M85 130 Q103 146 122 130 T160 130 T198 130 T235 130 L235 125 Q235 115 223 115 L97 115 Q85 115 85 125 Z" fill="#FFFDF9" />
+          <text x="160" y="160" text-anchor="middle" fill="#FFF8F6" font-family="serif" font-size="14" font-weight="bold" letter-spacing="1.5">SARITA BAINI</text>
+
+          <!-- 5 Candles -->
+          <g class="candle-group" transform="translate(106, 72)">
+            <rect x="0" y="14" width="8" height="30" rx="3" fill="#FFFDF9" stroke="#D4AF37" stroke-width="1.2" />
+            <line x1="4" y1="10" x2="4" y2="14" stroke="#3D111D" stroke-width="1.5" />
+            <path class="candle-flame" d="M4 0 C8 6, 8 11, 4 12 C0 11, 0 6, 4 0 Z" fill="#FFB703" />
+            <path class="candle-flame" d="M4 3 C6 7, 6 10, 4 11 C2 10, 2 7, 4 3 Z" fill="#FFF3B0" />
+            <circle class="candle-smoke hidden" cx="4" cy="6" r="4" fill="#CBD5E1" />
+          </g>
+
+          <g class="candle-group" transform="translate(131, 66)">
+            <rect x="0" y="14" width="8" height="36" rx="3" fill="#F7E6E4" stroke="#B86669" stroke-width="1.2" />
+            <line x1="4" y1="10" x2="4" y2="14" stroke="#3D111D" stroke-width="1.5" />
+            <path class="candle-flame" d="M4 0 C8 6, 8 11, 4 12 C0 11, 0 6, 4 0 Z" fill="#FFB703" />
+            <path class="candle-flame" d="M4 3 C6 7, 6 10, 4 11 C2 10, 2 7, 4 3 Z" fill="#FFF3B0" />
+            <circle class="candle-smoke hidden" cx="4" cy="6" r="4" fill="#CBD5E1" />
+          </g>
+
+          <g class="candle-group" transform="translate(156, 60)">
+            <rect x="0" y="14" width="8" height="42" rx="3" fill="#F3E5AB" stroke="#D4AF37" stroke-width="1.4" />
+            <line x1="4" y1="10" x2="4" y2="14" stroke="#3D111D" stroke-width="1.5" />
+            <path class="candle-flame" d="M4 -2 C9 5, 9 11, 4 12 C-1 11, -1 5, 4 -2 Z" fill="#FB8500" />
+            <path class="candle-flame" d="M4 2 C6.5 6.5, 6.5 10, 4 11 C1.5 10, 1.5 6.5, 4 2 Z" fill="#FFF3B0" />
+            <circle class="candle-smoke hidden" cx="4" cy="6" r="5" fill="#CBD5E1" />
+          </g>
+
+          <g class="candle-group" transform="translate(181, 66)">
+            <rect x="0" y="14" width="8" height="36" rx="3" fill="#F7E6E4" stroke="#B86669" stroke-width="1.2" />
+            <line x1="4" y1="10" x2="4" y2="14" stroke="#3D111D" stroke-width="1.5" />
+            <path class="candle-flame" d="M4 0 C8 6, 8 11, 4 12 C0 11, 0 6, 4 0 Z" fill="#FFB703" />
+            <path class="candle-flame" d="M4 3 C6 7, 6 10, 4 11 C2 10, 2 7, 4 3 Z" fill="#FFF3B0" />
+            <circle class="candle-smoke hidden" cx="4" cy="6" r="4" fill="#CBD5E1" />
+          </g>
+
+          <g class="candle-group" transform="translate(206, 72)">
+            <rect x="0" y="14" width="8" height="30" rx="3" fill="#FFFDF9" stroke="#D4AF37" stroke-width="1.2" />
+            <line x1="4" y1="10" x2="4" y2="14" stroke="#3D111D" stroke-width="1.5" />
+            <path class="candle-flame" d="M4 0 C8 6, 8 11, 4 12 C0 11, 0 6, 4 0 Z" fill="#FFB703" />
+            <path class="candle-flame" d="M4 3 C6 7, 6 10, 4 11 C2 10, 2 7, 4 3 Z" fill="#FFF3B0" />
+            <circle class="candle-smoke hidden" cx="4" cy="6" r="4" fill="#CBD5E1" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button type="button" id="blowCandlesBtn" onclick="window.blowOutCandles()" class="px-8 py-3.5 rounded-full bg-burgundy text-cream font-bold text-base shadow-lg hover:bg-burgundyDeep hover:shadow-glow active:scale-95 transition-all cursor-pointer border border-gold/50">
+          🌬️ Make a Wish &amp; Blow Candles
+        </button>
+        <button type="button" id="relightCandlesBtn" onclick="window.relightCandles()" class="hidden px-6 py-3.5 rounded-full bg-white text-burgundy font-bold text-sm border border-rosegold/50 hover:bg-blush active:scale-95 transition-all cursor-pointer">
+          🕯️ Relight Candles
+        </button>
+      </div>
+
+      <div id="wishCelebrationMsg" class="hidden mt-6 p-4 rounded-2xl bg-white/95 border border-gold/60 text-burgundy font-semibold text-sm sm:text-base">
+        🎉 जन्मदिनको शुभकामना Sarita Baini! May every single dream in your heart come true this year! 💖
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 5 Years of Long-Distance Sibling Bond Letter & Virtual Hug -->
+  <section id="sibling-letter" class="py-14 sm:py-22 px-4 sm:px-6 max-w-4xl mx-auto relative z-20">
+    <div class="luxury-card scroll-reveal relative rounded-3xl bg-white p-8 sm:p-14 shadow-polaroid border border-rosegold/30">
+      <div class="hidden sm:flex absolute top-8 right-8 w-20 h-20 rounded-full border-2 border-dashed border-gold/70 items-center justify-center text-center p-2 rotate-12 bg-cream pointer-events-none">
+        <span class="text-[10px] font-bold uppercase tracking-wider text-burgundy leading-tight">
+          5 Years<br />Across<br />The Miles
+        </span>
+      </div>
+
+      <p class="uppercase tracking-[0.22em] text-xs font-bold text-rosegoldDark mb-2">
+        From Your Older Sibling
+      </p>
+      <h2 class="section-heading font-serif text-3xl sm:text-5xl font-bold text-burgundy mb-6">
+        Almost 5 Years Apart, Yet Never Far From My Heart
+      </h2>
+
+      <div class="space-y-4 text-burgundy/85 text-base sm:text-lg leading-relaxed">
+        <p>
+          Dear <span class="font-bold text-burgundy">Sarita Baini</span>,
+        </p>
+        <p>
+          It still amazes me that nearly five years have passed since we were last together in person. Time moves so quickly, and life has taken us across different places, yet every single day I carry memories of your laughter, your kindness, and the joy you bring to everyone around you.
+        </p>
+        <p>
+          Watching you grow through photos and calls—seeing your radiant smile, your strength, and the graceful, resilient person you have become—fills me with more pride than words can ever express. Even on the days when I miss home and wish I could be right there beside you to cut your birthday cake, knowing you are shining makes every mile worthwhile.
+        </p>
+        <p>
+          Keep chasing your dreams with that fearless heart of yours. Until the day we finally reunite and celebrate together properly, know that you always have someone cheering the loudest for you from afar.
+        </p>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-blush flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div>
+          <p class="font-handwriting text-3xl text-burgundy">
+            Happy Birthday, Sarita Baini! ❤️
+          </p>
+          <p class="text-xs uppercase tracking-widest text-rosegoldDark font-semibold mt-1">
+            Counting Down Until Our Big Reunion
+          </p>
+        </div>
+
+        <div class="flex flex-col items-start sm:items-end">
+          <button type="button" id="sendHugBtn" onclick="window.sendVirtualHug(event)" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-rosegold to-rosegoldDark text-white font-bold text-sm sm:text-base shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer">
+            <span>🤗 Send a Virtual Hug (<span id="hugCountDisplay">0</span>)</span>
+          </button>
+          <span id="hugStatus" class="text-xs font-bold text-burgundy mt-2 min-h-[18px]"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Interactive "Open When..." Digital Envelopes -->
+  <section id="envelopes" class="py-14 sm:py-22 px-4 sm:px-6 max-w-6xl mx-auto relative z-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="uppercase tracking-[0.22em] text-xs font-bold text-rosegoldDark">
+        Little Notes For You
+      </span>
+      <h2 class="section-heading font-serif text-3xl sm:text-5xl font-bold text-burgundy mt-2 mb-3">
+        “Open When...” Envelopes
+      </h2>
+      <p class="text-burgundy/75 text-sm sm:text-base">
+        Whenever distance feels a little heavy, tap an envelope below to open a note written just for you, Sarita Baini.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+      <!-- Envelope 1 -->
+      <div onclick="window.toggleEnvelope(0)" role="button" tabindex="0" class="envelope-card scroll-reveal rounded-3xl bg-white border-2 border-rosegold/35 p-7 shadow-polaroid flex flex-col justify-between cursor-pointer hover:-translate-y-1 transition-all">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-blush text-2xl">🏡</span>
+            <span id="envBadge0" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cream text-rosegoldDark border border-rosegold/30">
+              Tap to Open
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">
+            Open when you miss home
+          </h3>
+          <p class="text-sm text-burgundy/65">
+            For the quiet evenings when 5 years feels like a long time...
+          </p>
+        </div>
+
+        <div id="envContent0" class="hidden mt-5 pt-5 border-t border-dashed border-rosegold/40 text-sm sm:text-base text-burgundy/90 leading-relaxed bg-cream/80 p-4 rounded-2xl">
+          “Home isn’t just a place on a map, Sarita Baini—it’s the bond we share. Close your eyes and remember all our childhood laughs. No matter where in the world we are, my heart is always right beside you.”
+        </div>
+      </div>
+
+      <!-- Envelope 2 -->
+      <div onclick="window.toggleEnvelope(1)" role="button" tabindex="0" class="envelope-card scroll-reveal rounded-3xl bg-white border-2 border-gold/45 p-7 shadow-polaroid flex flex-col justify-between cursor-pointer hover:-translate-y-1 transition-all">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-goldLight/50 text-2xl">☀️</span>
+            <span id="envBadge1" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cream text-rosegoldDark border border-gold/40">
+              Tap to Open
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">
+            Open when you need a smile
+          </h3>
+          <p class="text-sm text-burgundy/65">
+            A gentle reminder of how wonderful and loved you are...
+          </p>
+        </div>
+
+        <div id="envContent1" class="hidden mt-5 pt-5 border-t border-dashed border-gold/50 text-sm sm:text-base text-burgundy/90 leading-relaxed bg-cream/80 p-4 rounded-2xl">
+          “Look back at your photos from when we were kids wearing crowns and making silly peace signs! You’ve always had the brightest spark. Never forget how effortlessly you light up every room you walk into.”
+        </div>
+      </div>
+
+      <!-- Envelope 3 -->
+      <div onclick="window.toggleEnvelope(2)" role="button" tabindex="0" class="envelope-card scroll-reveal rounded-3xl bg-white border-2 border-burgundy/25 p-7 shadow-polaroid flex flex-col justify-between cursor-pointer hover:-translate-y-1 transition-all">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-blush text-2xl">🥂</span>
+            <span id="envBadge2" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cream text-burgundy border border-burgundy/20">
+              Tap to Open
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">
+            Open for our next reunion
+          </h3>
+          <p class="text-sm text-burgundy/65">
+            A promise for the day we finally close the distance...
+          </p>
+        </div>
+
+        <div id="envContent2" class="hidden mt-5 pt-5 border-t border-dashed border-burgundy/30 text-sm sm:text-base text-burgundy/90 leading-relaxed bg-cream/80 p-4 rounded-2xl">
+          “Consider this your official voucher for the biggest hug, endless stories, your favorite treats, and making up for every birthday we spent apart over the last 5 years. Soon, Sarita Baini!”
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Birthday Wishes & Local Guestbook -->
+  <section id="birthday-extras" class="px-4 py-14 sm:px-6 sm:py-20 relative z-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-10 text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-rosegoldDark">A little more love</span>
+        <h2 class="section-heading mt-2 font-serif text-3xl font-bold text-burgundy sm:text-5xl">Birthday Wishes &amp; Notes</h2>
+        <p class="mt-4 text-sm text-burgundy/75 sm:text-base">Leave a kind message or share Sarita's birthday page with someone special.</p>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="luxury-card scroll-reveal rounded-3xl border border-gold/40 bg-white/95 p-6 shadow-polaroid sm:p-8">
+          <span class="text-3xl" aria-hidden="true">✨</span>
+          <h3 class="mt-2 font-serif text-2xl font-bold text-burgundy">A little wish, just for you</h3>
+          <p id="surpriseWish" class="mt-4 min-h-20 rounded-2xl border border-blush bg-cream/70 p-4 text-base leading-relaxed text-burgundy/85" aria-live="polite">
+            May this new year bring you gentle mornings, brave dreams, and countless reasons to smile.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <button type="button" onclick="window.generateBirthdayWish()" class="rounded-full bg-burgundy px-5 py-3 text-sm font-bold text-cream transition hover:bg-rosegoldDark active:scale-95">🎁 Reveal another wish</button>
+            <button type="button" onclick="window.shareBirthdayGreeting()" class="rounded-full border border-rosegold/50 bg-blush px-5 py-3 text-sm font-bold text-burgundy transition hover:bg-rosegold/20 active:scale-95">💌 Share birthday greeting</button>
+          </div>
+          <p id="shareStatus" class="mt-3 min-h-5 text-xs font-semibold text-burgundy/70" aria-live="polite"></p>
+        </div>
+
+        <div class="luxury-card scroll-reveal rounded-3xl border border-rosegold/35 bg-white/95 p-6 shadow-polaroid sm:p-8">
+          <span class="text-3xl" aria-hidden="true">💌</span>
+          <h3 class="mt-2 font-serif text-2xl font-bold text-burgundy">Birthday guestbook</h3>
+          <p class="mt-1 text-xs text-burgundy/65">Notes are saved in this browser only; visitors on other devices won't see them.</p>
+          <form id="guestbookForm" class="mt-4 space-y-3">
+            <label class="sr-only" for="guestName">Your name</label>
+            <input id="guestName" name="name" maxlength="40" required placeholder="Your name" class="w-full rounded-xl border border-rosegold/35 bg-cream/60 px-4 py-3 text-sm text-burgundy outline-none transition focus:border-rosegoldDark focus:ring-2 focus:ring-rosegold/20" />
+            <label class="sr-only" for="guestMessage">Birthday message</label>
+            <textarea id="guestMessage" name="message" maxlength="240" rows="3" required placeholder="Write Sarita a birthday message..." class="w-full resize-y rounded-xl border border-rosegold/35 bg-cream/60 px-4 py-3 text-sm text-burgundy outline-none transition focus:border-rosegoldDark focus:ring-2 focus:ring-rosegold/20"></textarea>
+            <button type="submit" class="rounded-full bg-burgundy px-5 py-3 text-sm font-bold text-cream transition hover:bg-rosegoldDark active:scale-95">Add my note</button>
+          </form>
+          <p id="guestbookStatus" class="mt-3 min-h-5 text-xs font-semibold text-burgundy/70" aria-live="polite"></p>
+          <div id="guestbookEntries" class="mt-3 max-h-56 space-y-2 overflow-y-auto" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 pb-28 px-4 text-center border-t border-rosegold/20 bg-white/60 relative z-20">
+    <p class="font-nepali text-lg font-bold text-rosegoldDark mb-1">
+      जन्मदिनको शुभकामना, सरिता बहिनी! 🌸
+    </p>
+    <p class="font-serif text-2xl font-bold text-burgundy mb-2">
+      Happy Birthday, Sarita Tamang 🎂✨
+    </p>
+    <p class="text-xs sm:text-sm text-burgundy/70">
+      Crafted with endless love across the miles &bull; Celebrating 5 years of unbreakable sibling bond
+    </p>
+  </footer>
+
+  <!-- Birthday Welcome Popup -->
+  <div id="birthdayPopup" onclick="if(event.target===this) window.closeBirthdayPopup()" class="fixed inset-0 z-[70] hidden items-center justify-center bg-burgundyDeep/85 backdrop-blur-lg p-4" role="dialog" aria-modal="true" aria-labelledby="birthdayPopupTitle">
+    <div class="popup-card relative w-full max-w-md rounded-[32px] border border-gold/60 bg-gradient-to-b from-white to-cream p-6 sm:p-8 text-center shadow-2xl overflow-hidden">
+      <div class="absolute -right-16 -top-16 w-36 h-36 rounded-full border-[18px] border-gold/10 pointer-events-none"></div>
+      <div class="absolute -left-12 -bottom-12 w-28 h-28 rounded-full border-[14px] border-rosegold/10 pointer-events-none"></div>
+
+      <button type="button" onclick="window.closeBirthdayPopup()" aria-label="Close birthday message" class="absolute top-4 right-4 z-30 flex h-9 w-9 items-center justify-center rounded-full bg-burgundy text-white shadow-md transition-all hover:bg-rosegoldDark active:scale-95">
+        ✕
+      </button>
+
+      <div class="popup-crown text-5xl leading-none mb-3" aria-hidden="true">👑</div>
+      <p class="font-nepali text-sm font-bold uppercase tracking-[0.22em] text-rosegoldDark">
+        जन्मदिनको शुभकामना
+      </p>
+      <h2 id="birthdayPopupTitle" class="mt-2 font-serif text-4xl sm:text-5xl font-bold leading-tight text-burgundy">
+        Happy Birthday,<br />
+        <span class="italic text-rosegoldDark">Sarita Baini!</span>
+      </h2>
+      <div class="mx-auto my-5 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent"></div>
+      <p class="font-nepali text-base sm:text-lg font-semibold text-burgundy/85 leading-relaxed">
+        मायामयी सरिता बहिनी,<br />
+        तपाईंको यो विशेष दिन धेरै खुसी, माया र सफलताले भरिएको होस्।
+      </p>
+      <p class="mt-3 text-sm sm:text-base text-burgundy/75 leading-relaxed">
+        You are deeply loved, endlessly appreciated, and celebrated across every mile.
+      </p>
+
+      <button type="button" onclick="window.closeBirthdayPopup()" class="mt-6 inline-flex items-center justify-center gap-2 rounded-full border border-gold/50 bg-burgundy px-7 py-3 font-bold text-cream shadow-lg transition-all hover:bg-rosegoldDark active:scale-95">
+        <span>🎉</span>
+        <span>Open Your Birthday Surprise</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Memory Photos -->
+  <div id="photoLightbox" onclick="if(event.target===this) window.closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-burgundyDeep/90 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+    <div class="relative max-w-2xl w-full bg-white rounded-3xl p-4 sm:p-6 shadow-2xl border border-gold/40 overflow-hidden">
+      <button type="button" id="closeLightboxBtn" onclick="window.closeLightbox()" aria-label="Close photo view" class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-burgundy text-white flex items-center justify-center hover:bg-rosegoldDark active:scale-95 transition-all cursor-pointer shadow-md font-bold">
+        ✕
+      </button>
+
+      <div class="rounded-2xl overflow-hidden bg-cream max-h-[60vh] flex items-center justify-center">
+        <img id="lightboxImg" src="" alt="Sarita Baini Memory" class="w-full h-auto max-h-[60vh] object-contain" />
+      </div>
+
+      <div class="mt-5 text-center px-2">
+        <span id="lightboxEra" class="inline-block text-xs font-bold uppercase tracking-widest text-rosegoldDark mb-1"></span>
+        <h3 id="lightboxTitle" class="font-serif text-2xl sm:text-3xl font-bold text-burgundy mb-2"></h3>
+        <p id="lightboxCaption" class="text-sm sm:text-base text-burgundy/80 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * =========================================================================
+     * GLOBAL INTERACTIVE STATE & FUNCTIONS (BOUND DIRECTLY TO WINDOW FOR 100% CLICK RELIABILITY)
+     * =========================================================================
+     */
+    const memories = [
+      {
+        src: 'images/9c6deeca-9898-43e4-bc0f-ee037cf2e483.png',
+        category: 'childhood',
+        era: 'Childhood Heritage',
+        title: 'Grace in Traditional Tamang Attire',
+        shortNote: 'A bright smile in beautiful traditional attire ✨',
+        caption: 'जन्मदिनको शुभकामना Sarita Baini! In this cherished childhood portrait, your traditional dress and red beaded necklace shine as brightly as your smile—a beautiful memory of our roots and your joyful spirit.',
+        rotation: '-rotate-1'
+      },
+      {
+        src: 'images/a658314e-5233-4a11-8f90-278e08b91c16.png',
+        category: 'childhood',
+        era: 'Childhood Adventures',
+        title: 'Little Princess & Friends',
+        shortNote: 'Crowned with joy and endless laughter 👑',
+        caption: 'Even back then, you wore your crown like a true queen! Surrounded by friends, matching smiles, and carefree childhood fun—a reminder of how naturally you bring happiness everywhere.',
+        rotation: 'rotate-1'
+      },
+      {
+        src: 'images/small.png',
+        category: 'childhood',
+        era: 'Sweet Childhood',
+        title: 'Innocent Eyes & Warm Heart',
+        shortNote: 'My sweet little sister growing up so fast 💕',
+        caption: 'Every time I look at this close-up from your younger days, I’m reminded of the sweet, curious baini I will always protect and cherish no matter how grown up you become.',
+        rotation: '-rotate-1'
+      },
+      {
+        src: 'images/83ab442c-3a9a-4d48-81ee-7c71f4c5fe75.png',
+        category: 'celebration',
+        era: 'Birthday Glow',
+        title: 'Happy Birthday Celebration!',
+        shortNote: 'Glowing candles & golden birthday sash 🎂',
+        caption: 'Happy Birthday to you, Baini Sarita! With the birthday sash, cake, flowers, and glowing candles, this joyful celebration is one of my favorite memories to carry across all these miles.',
+        rotation: 'rotate-1'
+      },
+      {
+        src: 'images/946c2272-cbd0-472a-904b-d6a70e01cc0e.png',
+        category: 'celebration',
+        era: 'Recent Travels',
+        title: 'Standing Tall by the Waterfalls',
+        shortNote: 'Strong, confident, and unstoppable 🌊',
+        caption: 'Over these nearly 5 years apart, I have watched you grow into such a confident, graceful young woman. Standing proudly before the cascading waterfall—may your life always flow with abundance.',
+        rotation: '-rotate-1'
+      },
+      {
+        src: 'images/09aee4d0-f993-4422-ae2b-0f23307b593b.png',
+        category: 'celebration',
+        era: 'Candid Love',
+        title: 'Warmest Hugs & Evening Smiles',
+        shortNote: 'Full of love, warmth, and pure joy 🌙💖',
+        caption: 'Your warmth and affection shine right through this candid selfie. Counting down the days until I can get a real hug just like this in person!',
+        rotation: 'rotate-1'
+      }
+    ];
+
+    let currentFilter = 'all';
+    let slideshowMemoryIndex = 0;
+    let slideshowTimerId = null;
+
+    function getVisibleMemoryIndexes() {
+      return memories
+        .map((item, index) => ({ item, index }))
+        .filter(({ item }) => currentFilter === 'all' || item.category === currentFilter)
+        .map(({ index }) => index);
+    }
+
+    function updateSlideshow() {
+      const visibleIndexes = getVisibleMemoryIndexes();
+      if (!visibleIndexes.length) return;
+      if (!visibleIndexes.includes(slideshowMemoryIndex)) {
+        slideshowMemoryIndex = visibleIndexes[0];
+      }
+
+      const item = memories[slideshowMemoryIndex];
+      const position = visibleIndexes.indexOf(slideshowMemoryIndex);
+      document.getElementById('slideshowImage').src = item.src;
+      document.getElementById('slideshowImage').alt = item.title;
+      document.getElementById('slideshowTitle').textContent = item.title;
+      document.getElementById('slideshowCaption').textContent = item.caption;
+      document.getElementById('slideshowCount').textContent = `Memory ${position + 1} of ${visibleIndexes.length}`;
+    }
+
+    window.filterMemories = function(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === filter) {
+          btn.className = 'filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-burgundy text-cream shadow-sm active:scale-95 transition-all cursor-pointer';
+        } else {
+          btn.className = 'filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-burgundy border border-rosegold/50 hover:bg-blush active:scale-95 transition-all cursor-pointer';
+        }
+      });
+      renderGalleryGrid();
+      updateSlideshow();
+    };
+
+    function moveSlideshow(step) {
+      const visibleIndexes = getVisibleMemoryIndexes();
+      if (!visibleIndexes.length) return;
+      let position = visibleIndexes.indexOf(slideshowMemoryIndex);
+      if (position < 0) position = 0;
+      position = (position + step + visibleIndexes.length) % visibleIndexes.length;
+      slideshowMemoryIndex = visibleIndexes[position];
+      updateSlideshow();
+    }
+
+    window.nextSlide = function() {
+      moveSlideshow(1);
+    };
+
+    window.previousSlide = function() {
+      moveSlideshow(-1);
+    };
+
+    window.toggleSlideshow = function() {
+      const button = document.getElementById('slideshowPlayBtn');
+      if (slideshowTimerId) {
+        clearInterval(slideshowTimerId);
+        slideshowTimerId = null;
+        if (button) button.textContent = '▶ Start slideshow';
+        return;
+      }
+
+      if (button) button.textContent = '❚❚ Pause slideshow';
+      slideshowTimerId = setInterval(() => moveSlideshow(1), 4000);
+    };
+
+    window.openCurrentSlide = function() {
+      window.openLightbox(slideshowMemoryIndex);
+    };
+
+    const birthdayWishes = [
+      'May this new year bring you gentle mornings, brave dreams, and countless reasons to smile.',
+      'May every kind thing you give the world find its way back to you multiplied with love.',
+      'May your next chapter be filled with beautiful surprises, new adventures, and people who make you feel at home.',
+      'Keep shining in your own bright way, Sarita. The world is luckier with you in it.',
+      'May your heart feel close to home today, no matter how many miles are between us.',
+      'Wishing you a year of laughter that lingers, dreams that grow, and memories worth keeping forever.'
+    ];
+    let lastWishIndex = 0;
+
+    window.generateBirthdayWish = function() {
+      let nextWishIndex = Math.floor(Math.random() * birthdayWishes.length);
+      while (birthdayWishes.length > 1 && nextWishIndex === lastWishIndex) {
+        nextWishIndex = Math.floor(Math.random() * birthdayWishes.length);
+      }
+      lastWishIndex = nextWishIndex;
+      const wish = document.getElementById('surpriseWish');
+      if (wish) wish.textContent = birthdayWishes[nextWishIndex];
+    };
+
+    window.shareBirthdayGreeting = async function() {
+      const message = 'Happy Birthday, Sarita Baini! 🎂💖 Sending you love, joy, and the biggest virtual hug. ' + window.location.href;
+      const status = document.getElementById('shareStatus');
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Happy Birthday, Sarita!',
+            text: 'जन्मदिनको शुभकामना, Sarita Baini! 🎂💖',
+            url: window.location.href
+          });
+          if (status) status.textContent = 'Birthday greeting shared. Thank you for spreading the love!';
+          return;
+        } catch (error) {
+          if (error && error.name === 'AbortError') return;
+          if (status) status.textContent = 'Could not open the share menu. Trying to copy the greeting instead.';
+        }
+      }
+
+      if (!navigator.clipboard || !navigator.clipboard.writeText) {
+        if (status) status.textContent = 'Sharing is not available here. Copy the page address from your browser to share it.';
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(message);
+        if (status) status.textContent = 'Birthday greeting and page link copied to clipboard!';
+      } catch (error) {
+        if (status) status.textContent = 'Could not copy the greeting. Please copy the page address from your browser.';
+      }
+    };
+
+    const guestbookStorageKey = 'saritaBirthdayGuestbook';
+    let guestbookMessages = [];
+
+    function renderGuestbook() {
+      const container = document.getElementById('guestbookEntries');
+      if (!container) return;
+      container.replaceChildren();
+
+      guestbookMessages.forEach((entry) => {
+        const card = document.createElement('article');
+        card.className = 'rounded-xl border border-blush bg-cream/60 p-3';
+        const name = document.createElement('p');
+        name.className = 'text-xs font-bold text-rosegoldDark';
+        name.textContent = entry.name;
+        const message = document.createElement('p');
+        message.className = 'mt-1 whitespace-pre-wrap break-words text-sm leading-relaxed text-burgundy/85';
+        message.textContent = entry.message;
+        card.append(name, message);
+        container.appendChild(card);
+      });
+    }
+
+    function loadGuestbook() {
+      const status = document.getElementById('guestbookStatus');
+      try {
+        const saved = window.localStorage.getItem(guestbookStorageKey);
+        if (!saved) return;
+        const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed)) throw new Error('Stored guestbook data is not a list.');
+        guestbookMessages = parsed
+          .filter((entry) => entry && typeof entry.name === 'string' && typeof entry.message === 'string')
+          .slice(0, 10);
+        renderGuestbook();
+      } catch (error) {
+        if (status) status.textContent = 'Guestbook notes could not be loaded from this browser.';
+      }
+    }
+
+    function addGuestbookMessage(event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const nameInput = document.getElementById('guestName');
+      const messageInput = document.getElementById('guestMessage');
+      const status = document.getElementById('guestbookStatus');
+      const name = nameInput.value.trim();
+      const message = messageInput.value.trim();
+
+      if (!name || !message) {
+        status.textContent = 'Please enter both your name and a birthday message.';
+        return;
+      }
+
+      const updatedMessages = [{ name, message }, ...guestbookMessages].slice(0, 10);
+      try {
+        window.localStorage.setItem(guestbookStorageKey, JSON.stringify(updatedMessages));
+      } catch (error) {
+        status.textContent = 'Could not save this note in your browser. Check storage settings and try again.';
+        return;
+      }
+
+      guestbookMessages = updatedMessages;
+      renderGuestbook();
+      form.reset();
+      status.textContent = 'Your birthday note has been saved in this browser. 💖';
+    }
+
+    let revealObserver = null;
+
+    function setupScrollReveal(root) {
+      const elements = root
+        ? (root.matches && root.matches('.scroll-reveal') ? [root] : root.querySelectorAll('.scroll-reveal'))
+        : document.querySelectorAll('.scroll-reveal');
+
+      if (!('IntersectionObserver' in window)) {
+        elements.forEach((element) => element.classList.add('is-visible'));
+        return;
+      }
+
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      }
+
+      elements.forEach((element) => revealObserver.observe(element));
+    }
+
+    function renderGalleryGrid() {
+      const grid = document.getElementById('galleryGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      memories.forEach((item, index) => {
+        if (currentFilter !== 'all' && item.category !== currentFilter) return;
+
+        const card = document.createElement('article');
+        card.setAttribute('role', 'button');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('onclick', `window.openLightbox(${index})`);
+        card.className = `scroll-reveal group relative bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-blush cursor-pointer transform ${item.rotation} hover:rotate-0 hover:-translate-y-2 transition-all duration-300`;
+        card.style.transitionDelay = `${grid.querySelectorAll('article').length * 90}ms`;
+        card.innerHTML = `
+          <div class="washi-tape"></div>
+          <div class="overflow-hidden rounded-xl aspect-[4/5] bg-blush relative">
+            <img
+              src="${item.src}"
+              alt="${item.title}"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x625/F7E6E4/5C1E2E?text=Sarita+Baini+Memory';"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-burgundyDeep/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4 pointer-events-none">
+              <span class="px-4 py-1.5 rounded-full bg-white/95 text-burgundy text-xs font-bold shadow">
+                🔍 Read Memory Note
+              </span>
+            </div>
+          </div>
+          <div class="mt-4 text-center px-1">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-rosegoldDark">${item.era}</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-burgundy mt-0.5">${item.title}</h3>
+            <p class="font-handwriting text-xl text-burgundy/80 mt-1">${item.shortNote}</p>
+          </div>
+        `;
+        grid.appendChild(card);
+        setupScrollReveal(card);
+      });
+    }
+
+    window.openLightbox = function(index) {
+      const item = memories[index];
+      if (!item) return;
+      const lightbox = document.getElementById('photoLightbox');
+      document.getElementById('lightboxImg').src = item.src;
+      document.getElementById('lightboxEra').textContent = item.era;
+      document.getElementById('lightboxTitle').textContent = item.title;
+      document.getElementById('lightboxCaption').textContent = item.caption;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    };
+
+    window.closeLightbox = function() {
+      const lightbox = document.getElementById('photoLightbox');
+      if (!lightbox) return;
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    };
+
+    window.openBirthdayPopup = function() {
+      const popup = document.getElementById('birthdayPopup');
+      if (!popup) return;
+      popup.classList.remove('hidden');
+      popup.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => popup.classList.add('is-open'));
+      window.celebrateConfetti(150);
+    };
+
+    window.closeBirthdayPopup = function() {
+      const popup = document.getElementById('birthdayPopup');
+      if (!popup) return;
+      popup.classList.remove('is-open');
+      setTimeout(() => {
+        popup.classList.add('hidden');
+        popup.classList.remove('flex');
+        document.body.style.overflow = '';
+      }, 350);
+    };
+
+    /**
+     * =========================================================================
+     * NEPALI BIRTHDAY SONG ENGINE (SYNTHESIZED MELODY + KARAOKE LYRICS + SPEECH)
+     * =========================================================================
+     */
+    const songState = {
+      ctx: null,
+      masterGain: null,
+      isPlaying: false,
+      isMuted: false,
+      volume: 0.65,
+      noteIndex: 0,
+      timerId: null,
+      noteSpawnId: null,
+      eqId: null,
+      // "Janmadin ko Shubhakamana Meri Pyari Sarita Baini" / Happy Birthday melody in F Major
+      melody: [
+        // Line 0: जन्मदिनको शुभकामना, मेरी प्यारी सरिता बहिनी (8 notes)
+        { f: 261.63, d: 0.75, line: 0 }, { f: 261.63, d: 0.25, line: 0 },
+        { f: 293.66, d: 1.0,  line: 0 }, { f: 261.63, d: 1.0,  line: 0 },
+        { f: 349.23, d: 1.0,  line: 0 }, { f: 329.63, d: 1.8,  line: 0 },
+        // Line 1: सधैं हाँसी-खुसी रहनु, फूल झैं सधैं फक्रिरहनु (6 notes)
+        { f: 261.63, d: 0.75, line: 1 }, { f: 261.63, d: 0.25, line: 1 },
+        { f: 293.66, d: 1.0,  line: 1 }, { f: 261.63, d: 1.0,  line: 1 },
+        { f: 392.00, d: 1.0,  line: 1 }, { f: 349.23, d: 1.8,  line: 1 },
+        // Line 2: पाँच वर्ष टाढा भए पनि, मुटुभरि तिम्रै माया छ (7 notes)
+        { f: 261.63, d: 0.75, line: 2 }, { f: 261.63, d: 0.25, line: 2 },
+        { f: 523.25, d: 1.0,  line: 2 }, { f: 440.00, d: 1.0,  line: 2 },
+        { f: 349.23, d: 1.0,  line: 2 }, { f: 329.63, d: 1.0,  line: 2 },
+        { f: 293.66, d: 1.8,  line: 2 },
+        // Line 3: Happy Birthday to you बहिनी सरिता, सफलताले सधैं चुमिरहोस्! (6 notes)
+        { f: 466.16, d: 0.75, line: 3 }, { f: 466.16, d: 0.25, line: 3 },
+        { f: 440.00, d: 1.0,  line: 3 }, { f: 349.23, d: 1.0,  line: 3 },
+        { f: 392.00, d: 1.0,  line: 3 }, { f: 349.23, d: 2.2,  line: 3 }
+      ]
+    };
+
+    function playChimeNote(freq, durSec) {
+      if (songState.isMuted) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!songState.ctx) {
+          songState.ctx = new AudioCtx();
+          songState.masterGain = songState.ctx.createGain();
+          songState.masterGain.gain.value = songState.isMuted ? 0 : songState.volume;
+          songState.masterGain.connect(songState.ctx.destination);
+        }
+        if (songState.ctx.state === 'suspended') {
+          songState.ctx.resume();
+        }
+        const now = songState.ctx.currentTime;
+
+        const osc1 = songState.ctx.createOscillator();
+        const osc2 = songState.ctx.createOscillator();
+        const gain = songState.ctx.createGain();
+
+        osc1.type = 'sine';
+        osc1.frequency.setValueAtTime(freq, now);
+
+        osc2.type = 'triangle';
+        osc2.frequency.setValueAtTime(freq * 2, now);
+
+        const gain2 = songState.ctx.createGain();
+        gain2.gain.setValueAtTime(0.14, now);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(0.24, now + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + durSec + 0.35);
+
+        osc1.connect(gain);
+        osc2.connect(gain2);
+        gain2.connect(gain);
+        gain.connect(songState.masterGain);
+
+        osc1.start(now);
+        osc2.start(now);
+        osc1.stop(now + durSec + 0.4);
+        osc2.stop(now + durSec + 0.4);
+      } catch (e) {
+        // Fallback safe ignore if audio is restricted
+      }
+    }
+
+    function highlightLyricLine(lineIdx) {
+      document.querySelectorAll('.lyric-line').forEach((el) => {
+        if (Number(el.dataset.line) === lineIdx) {
+          el.classList.add('active-lyric');
+        } else {
+          el.classList.remove('active-lyric');
+        }
+      });
+    }
+
+    function spawnFloatingMusicNote() {
+      const wrapper = document.getElementById('heroMusicWrapper');
+      if (!wrapper) return;
+      const notes = ['🎵', '🎶', '✨', '💖', '🌸'];
+      const span = document.createElement('span');
+      span.className = 'floating-note text-xl sm:text-2xl';
+      span.textContent = notes[Math.floor(Math.random() * notes.length)];
+      span.style.left = `${15 + Math.random() * 70}%`;
+      span.style.top = '-10px';
+      wrapper.appendChild(span);
+      setTimeout(() => span.remove(), 2200);
+    }
+
+    function updateSongButtonsUI() {
+      const heroText = document.getElementById('heroSongText');
+      const heroIcon = document.getElementById('heroSongIcon');
+      const stickyLabel = document.getElementById('stickyPlayLabel');
+      const stickyIcon = document.getElementById('stickyPlayIcon');
+      const cardLabel = document.getElementById('cardPlayLabel');
+      const cardIcon = document.getElementById('cardPlayIcon');
+      const feedback = document.getElementById('audioFeedbackMsg');
+
+      if (songState.isPlaying) {
+        if (heroText) heroText.textContent = 'Pause Nepali Song';
+        if (heroIcon) heroIcon.textContent = '⏸️';
+        if (stickyLabel) stickyLabel.textContent = 'Pause';
+        if (stickyIcon) stickyIcon.textContent = '⏸';
+        if (cardLabel) cardLabel.textContent = 'Pause Nepali Song';
+        if (cardIcon) cardIcon.textContent = '⏸';
+        if (feedback) feedback.textContent = '🎶 Playing: जन्मदिनको शुभकामना मेरी प्यारी सरिता बहिनी...';
+      } else {
+        if (heroText) heroText.textContent = 'Play Nepali Birthday Song';
+        if (heroIcon) heroIcon.textContent = '🎶';
+        if (stickyLabel) stickyLabel.textContent = 'Play Song';
+        if (stickyIcon) stickyIcon.textContent = '▶';
+        if (cardLabel) cardLabel.textContent = 'Play Song & Sing Along';
+        if (cardIcon) cardIcon.textContent = '▶';
+        if (feedback) feedback.textContent = 'Paused. Tap Play anytime to hear the melody again!';
+      }
+      updateSongStatus();
+    }
+
+    function stepSongMelody() {
+      if (!songState.isPlaying) return;
+      const step = songState.melody[songState.noteIndex];
+      const durSec = (step.d * 420) / 1000;
+
+      playChimeNote(step.f, durSec);
+      highlightLyricLine(step.line);
+
+      songState.noteIndex = (songState.noteIndex + 1) % songState.melody.length;
+      songState.timerId = setTimeout(stepSongMelody, step.d * 430);
+    }
+
+    window.startNepaliSong = function() {
+      if (songState.isPlaying) return;
+      songState.isPlaying = true;
+      updateSongButtonsUI();
+      stepSongMelody();
+      window.celebrateConfetti(60);
+
+      songState.noteSpawnId = setInterval(spawnFloatingMusicNote, 650);
+      songState.eqId = setInterval(() => {
+        document.querySelectorAll('.eq-bar').forEach(bar => {
+          bar.style.height = `${4 + Math.floor(Math.random() * 12)}px`;
+        });
+      }, 180);
+    };
+
+    window.stopNepaliSong = function() {
+      songState.isPlaying = false;
+      clearTimeout(songState.timerId);
+      clearInterval(songState.noteSpawnId);
+      clearInterval(songState.eqId);
+      document.querySelectorAll('.eq-bar').forEach((bar, i) => {
+        bar.style.height = i === 1 ? '12px' : '6px';
+      });
+      updateSongButtonsUI();
+    };
+
+    window.toggleNepaliSong = function() {
+      if (songState.isPlaying) {
+        window.stopNepaliSong();
+      } else {
+        window.startNepaliSong();
+      }
+    };
+
+    window.toggleSongMute = function() {
+      songState.isMuted = !songState.isMuted;
+      if (!songState.isMuted && songState.volume === 0) {
+        songState.volume = 0.65;
+        const volumeSlider = document.getElementById('songVolume');
+        if (volumeSlider) volumeSlider.value = '65';
+      }
+      const muteIcon = document.getElementById('muteIcon');
+      if (muteIcon) muteIcon.textContent = songState.isMuted ? '🔇' : '🔊';
+      if (songState.masterGain && songState.ctx) {
+        songState.masterGain.gain.setTargetAtTime(songState.isMuted ? 0 : songState.volume, songState.ctx.currentTime, 0.03);
+      }
+      updateSongStatus();
+    };
+
+    window.setSongVolume = function(value) {
+      const parsedVolume = Number(value);
+      if (!Number.isFinite(parsedVolume)) return;
+      songState.volume = Math.min(1, Math.max(0, parsedVolume / 100));
+      if (songState.volume === 0) {
+        songState.isMuted = true;
+      } else if (songState.isMuted) {
+        songState.isMuted = false;
+      }
+
+      const muteIcon = document.getElementById('muteIcon');
+      if (muteIcon) muteIcon.textContent = songState.isMuted ? '🔇' : '🔊';
+      if (songState.masterGain && songState.ctx) {
+        songState.masterGain.gain.setTargetAtTime(songState.isMuted ? 0 : songState.volume, songState.ctx.currentTime, 0.03);
+      }
+      updateSongStatus();
+    };
+
+    function updateSongStatus() {
+      const status = document.getElementById('stickySongStatus');
+      if (!status) return;
+      const stateLabel = songState.isMuted
+        ? 'Muted'
+        : `${Math.round(songState.volume * 100)}% volume`;
+      status.textContent = `🎵 ${songState.isPlaying ? 'Playing' : 'Paused'} · ${stateLabel}`;
+    }
+
+    window.speakNepaliWish = function() {
+      const feedback = document.getElementById('audioFeedbackMsg');
+      window.celebrateConfetti(50);
+      highlightLyricLine(0);
+
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(
+          'Janmadin ko shubhakamana, meri pyari Sarita baini! Happy Birthday to you, Sarita baini!'
+        );
+        utter.rate = 0.92;
+        utter.pitch = 1.1;
+        utter.onstart = () => {
+          if (feedback) feedback.textContent = '🗣️ Speaking: “Janmadin ko shubhakamana, meri pyari Sarita baini!”';
+        };
+        utter.onend = () => {
+          if (feedback) feedback.textContent = '💖 Sent with love across the miles to Sarita Baini!';
+        };
+        window.speechSynthesis.speak(utter);
+      } else {
+        window.startNepaliSong();
+      }
+    };
+
+    /**
+     * =========================================================================
+     * VIRTUAL CAKE, HUGS & ENVELOPES
+     * =========================================================================
+     */
+    let candlesLit = true;
+
+    window.blowOutCandles = function() {
+      if (!candlesLit) return;
+      candlesLit = false;
+
+      document.querySelectorAll('.candle-flame').forEach(f => f.classList.add('hidden'));
+      document.querySelectorAll('.candle-smoke').forEach(s => {
+        s.classList.remove('hidden');
+        s.classList.add('smoke-puff');
+      });
+
+      document.getElementById('blowCandlesBtn').classList.add('hidden');
+      document.getElementById('relightCandlesBtn').classList.remove('hidden');
+      document.getElementById('wishCelebrationMsg').classList.remove('hidden');
+      document.getElementById('cakeInstruction').textContent = 'Woohoo! Your wish is on its way across the sky, Sarita Baini!';
+
+      playChimeNote(523.25, 0.3);
+      setTimeout(() => playChimeNote(659.25, 0.3), 120);
+      setTimeout(() => playChimeNote(783.99, 0.6), 240);
+      window.celebrateConfetti(140);
+    };
+
+    window.relightCandles = function() {
+      candlesLit = true;
+      document.querySelectorAll('.candle-flame').forEach(f => f.classList.remove('hidden'));
+      document.querySelectorAll('.candle-smoke').forEach(s => {
+        s.classList.add('hidden');
+        s.classList.remove('smoke-puff');
+      });
+      document.getElementById('blowCandlesBtn').classList.remove('hidden');
+      document.getElementById('relightCandlesBtn').classList.add('hidden');
+      document.getElementById('wishCelebrationMsg').classList.add('hidden');
+      document.getElementById('cakeInstruction').textContent = 'Close your eyes, make your biggest wish for the year ahead, and tap the candles or button below!';
+    };
+
+    let hugCounter = 0;
+    window.sendVirtualHug = function(evt) {
+      hugCounter += 1;
+      const countEl = document.getElementById('hugCountDisplay');
+      const statusEl = document.getElementById('hugStatus');
+      if (countEl) countEl.textContent = String(hugCounter);
+      if (statusEl) {
+        statusEl.textContent = `💖 Hug #${hugCounter} delivered straight to Sarita Baini across the miles!`;
+      }
+
+      playChimeNote(440, 0.2);
+      setTimeout(() => playChimeNote(554.37, 0.35), 110);
+
+      const startX = (evt && evt.clientX) ? evt.clientX : window.innerWidth / 2;
+      const startY = (evt && evt.clientY) ? evt.clientY : window.innerHeight / 2;
+      const icons = ['💖', '🤗', '🌸', '✨', '💕'];
+
+      for (let i = 0; i < 14; i++) {
+        const el = document.createElement('span');
+        el.className = 'hug-heart text-2xl';
+        el.textContent = icons[i % icons.length];
+        el.style.left = `${startX}px`;
+        el.style.top = `${startY}px`;
+        el.style.setProperty('--tx', `${(Math.random() - 0.5) * 240}px`);
+        el.style.setProperty('--ty', `${-100 - Math.random() * 180}px`);
+        el.style.setProperty('--rot', `${(Math.random() - 0.5) * 50}deg`);
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1800);
+      }
+    };
+
+    window.toggleEnvelope = function(idx) {
+      const content = document.getElementById(`envContent${idx}`);
+      const badge = document.getElementById(`envBadge${idx}`);
+      if (!content || !badge) return;
+
+      const isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        badge.textContent = 'Opened 💌';
+        playChimeNote(523.25, 0.25);
+      } else {
+        content.classList.add('hidden');
+        badge.textContent = 'Tap to Open';
+      }
+    };
+
+    /**
+     * =========================================================================
+     * CONFETTI ENGINE & AMBIENT PETALS
+     * =========================================================================
+     */
+    const confettiCanvas = document.getElementById('confettiCanvas');
+    const confettiCtx = confettiCanvas ? confettiCanvas.getContext('2d') : null;
+    let confettiPieces = [];
+
+    function resizeConfettiCanvas() {
+      if (!confettiCanvas) return;
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfettiCanvas);
+    resizeConfettiCanvas();
+
+    window.celebrateConfetti = function(count = 110) {
+      if (!confettiCanvas) return;
+      const colors = ['#D98A8C', '#D4AF37', '#5C1E2E', '#F7E6E4', '#FFB703', '#E5989B'];
+      for (let i = 0; i < count; i++) {
+        confettiPieces.push({
+          x: confettiCanvas.width * (0.2 + Math.random() * 0.6),
+          y: confettiCanvas.height * 0.35,
+          vx: (Math.random() - 0.5) * 14,
+          vy: -6 - Math.random() * 11,
+          gravity: 0.28,
+          size: 6 + Math.random() * 7,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rotation: Math.random() * 360,
+          vRot: (Math.random() - 0.5) * 12,
+          alpha: 1
+        });
+      }
+    };
+
+    function runConfettiLoop() {
+      if (confettiCtx && confettiCanvas) {
+        confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+        confettiPieces.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.99;
+          p.rotation += p.vRot;
+          p.alpha -= 0.006;
+
+          confettiCtx.save();
+          confettiCtx.translate(p.x, p.y);
+          confettiCtx.rotate((p.rotation * Math.PI) / 180);
+          confettiCtx.globalAlpha = Math.max(0, p.alpha);
+          confettiCtx.fillStyle = p.color;
+          confettiCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+          confettiCtx.restore();
+        });
+        confettiPieces = confettiPieces.filter(p => p.alpha > 0 && p.y < confettiCanvas.height + 30);
+      }
+      requestAnimationFrame(runConfettiLoop);
+    }
+
+    function initAmbientPetals() {
+      const container = document.getElementById('petalContainer');
+      if (!container) return;
+      const petalColors = ['#F2B5B8', '#D98A8C', '#F3E5AB'];
+      for (let i = 0; i < 14; i++) {
+        const petal = document.createElement('div');
+        petal.className = 'petal';
+        const size = 10 + Math.random() * 9;
+        petal.style.width = `${size}px`;
+        petal.style.height = `${size * 0.75}px`;
+        petal.style.left = `${Math.random() * 100}vw`;
+        petal.style.backgroundColor = petalColors[i % petalColors.length];
+        petal.style.borderRadius = '60% 40% 60% 40%';
+        petal.style.animationDuration = `${11 + Math.random() * 12}s`;
+        petal.style.animationDelay = `${Math.random() * 10}s`;
+        container.appendChild(petal);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderGalleryGrid();
+      updateSlideshow();
+      loadGuestbook();
+      const guestbookForm = document.getElementById('guestbookForm');
+      if (guestbookForm) guestbookForm.addEventListener('submit', addGuestbookMessage);
+      initAmbientPetals();
+      runConfettiLoop();
+
+      updateSongStatus();
+      setupScrollReveal();
+
+      setTimeout(() => {
+        window.openBirthdayPopup();
+      }, 450);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          window.closeBirthdayPopup();
+          window.closeLightbox();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
